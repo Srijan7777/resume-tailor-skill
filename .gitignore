@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────────────────────
+# PERSONAL DATA AND SECRETS — never commit these.
+# The templates/ directory holds the safe, empty versions.
+# ─────────────────────────────────────────────────────────────
+
+# Google OAuth client + token. Committing these compromises the account.
+credentials.json
+token.json
+
+# Your actual resume and evidence ledger.
+master.tex
+master.pdf
+profile.md
+
+# Generated applications: tailored resumes and gap reports.
+out/
+
+# Contact spreadsheets and outreach state — these hold other people's
+# email addresses as well as your own.
+outreach/*.xlsx
+outreach/*.csv
+outreach/drafts/
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

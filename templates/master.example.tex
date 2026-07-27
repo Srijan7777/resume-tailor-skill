@@ -1,0 +1,163 @@
+%-------------------------
+% Resume in LaTeX
+% Author: Your Name
+% Template: Jake Gutierrez-inspired, ATS-optimized single-column
+% License: MIT
+%
+% THIS IS THE CANONICAL MASTER. One format, forever. Copy to ../master.tex.
+% Update this file in place as experience changes.
+% Never fork it into a new format. Tailored copies live in out/.
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.85in}
+\addtolength{\textheight}{1.6in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure PDF is machine-readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*, itemsep=2pt, topsep=3pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Your Name} \ \vspace{3pt}
+    \small Your City, Country $\cdot$ Open to relocation $\cdot$ +00-0000000000 $\cdot$
+    \href{mailto:you@example.com}{you@example.com} \ \vspace{1pt}
+    \href{https://linkedin.com/in/your-handle}{linkedin.com/in/your-handle} $\cdot$
+    \href{https://github.com/your-handle}{github.com/your-handle}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small
+Two to three sentences describing what you build, the stack you build it in, and the one
+or two themes you want a recruiter to remember. The tailor rewrites this per JD.
+
+\vspace{-6pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Current Employer}{Mon YYYY -- Present}
+      {Your Title}{City, Country}
+      \resumeItemListStart
+        \resumeItem{\textbf{Verb} what you built, in \textbf{which technologies}, at \textbf{what scale}, with \textbf{a real metric}.}
+        \resumeItem{\textbf{Verb} the next most important thing you owned end to end.}
+        \resumeItem{\textbf{Verb} a third accomplishment, ideally with a number you can defend.}
+        \resumeItem{\textbf{Verb} design/mentoring/process work that shows seniority.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Previous Employer}{Mon YYYY -- Mon YYYY}
+      {Your Title}{City, Country}
+      \resumeItemListStart
+        \resumeItem{\textbf{Verb} what you shipped and the scale it ran at.}
+        \resumeItem{\textbf{Verb} end-to-end ownership: testing, CI/CD, deployment, observability.}
+        \resumeItem{\textbf{Verb} a measurable improvement you drove.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Project One} $|$ \emph{Tech, Tech, Tech}}{Mon YYYY -- Present}
+          \resumeItemListStart
+            \resumeItem{\textbf{Building} what it does and the interesting engineering in it.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Project Two} $|$ \emph{Tech, Tech, Tech}}{Mon YYYY}
+          \resumeItemListStart
+            \resumeItem{\textbf{Built} what it does, with a metric if you have one.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: ...} \
+     \textbf{Frameworks}{: ...} \
+     \textbf{Infrastructure and Tools}{: ...} \
+     \textbf{Databases}{: ...} \
+     \textbf{Practices}{: ...} \
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Your University}{Mon YYYY}
+      {Your Degree}{City, Country}
+  \resumeSubHeadingListEnd
+
+\end{document}
